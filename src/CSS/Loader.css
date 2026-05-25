@@ -1,0 +1,32 @@
+.loader-container {
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #021b3a;
+}
+
+.loader {
+  width: 70px;
+  height: 70px;
+
+  border: 6px solid #1e3a5f;
+  border-top: 6px solid #4deeea;
+
+  border-radius: 50%;
+
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
